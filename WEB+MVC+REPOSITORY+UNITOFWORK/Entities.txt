@@ -1,0 +1,25 @@
+public class BaseEntity
+    {
+        public int Id { get; set; }
+    }
+
+public class Address : BaseEntity
+    {
+        public string Street { get; set; }
+        public string City { get; set; }
+        public int Number { get; set; }
+    }
+
+public class Owner : BaseEntity
+    {
+        public string FullName { get; set; }
+        public string Profil { get; set; }
+        public string Avatar { get; set; }
+        public Address Address { get; set; }
+    }
+public class PortfolioItem : BaseEntity
+    {
+        public string ProjectName { get; set; }
+        public string Description { get; set; }
+        public string ImageUrl { get; set; }
+    }
